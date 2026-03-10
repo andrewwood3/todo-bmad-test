@@ -1,0 +1,46 @@
+# generated: 2026-03-10
+# project: todo
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+
+generated: 2026-03-10
+project: todo
+project_key: NOKEY
+tracking_system: file-system
+story_location: "{project-root}/_bmad-output/implementation-artifacts"
+
+development_status:
+  epic-1: done
+  1-1-set-up-project-foundation: done
+  1-2-create-and-view-todos: done
+  epic-1-retrospective: optional
+
+  epic-2: done
+  2-1-toggle-todo-completion: done
+  2-2-delete-a-todo: done
+  epic-2-retrospective: optional
+
+  epic-3: done
+  3-1-loading-and-empty-states: done
+  3-2-error-handling-and-recovery: done
+  3-3-responsive-design-and-accessibility: done
+  epic-3-retrospective: optional
